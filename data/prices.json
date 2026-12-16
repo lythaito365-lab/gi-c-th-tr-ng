@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:39:32+07:00",
+ "updated": "2026-12-16T10:34:04+07:00",
  "demo": false,
  "errors": [
   "sjc: HTTPError: HTTP Error 403: Forbidden"
@@ -13,7 +13,7 @@
    "unit": "đ",
    "price": 3946.71,
    "source": "Vietcombank",
-   "asof": "2026-12-16T09:39+07:00",
+   "asof": "2026-12-16T10:34+07:00",
    "stale": false,
    "change": 2.56,
    "change_pct": 0.065,
@@ -76,7 +76,7 @@
    "unit": "đ",
    "price": 28752.6,
    "source": "Vietcombank",
-   "asof": "2026-12-16T09:39+07:00",
+   "asof": "2026-12-16T10:34+07:00",
    "stale": false,
    "change": 124.82,
    "change_pct": 0.436,
@@ -139,7 +139,7 @@
    "unit": "đ",
    "price": 165.79,
    "source": "Vietcombank",
-   "asof": "2026-12-16T09:39+07:00",
+   "asof": "2026-12-16T10:34+07:00",
    "stale": false,
    "change": 0.58,
    "change_pct": 0.351,
@@ -202,7 +202,7 @@
    "unit": "đ",
    "price": 26240.0,
    "source": "Vietcombank",
-   "asof": "2026-12-16T09:39+07:00",
+   "asof": "2026-12-16T10:34+07:00",
    "stale": false,
    "change": 60.0,
    "change_pct": 0.229,
@@ -265,14 +265,13 @@
    "unit": "đ",
    "price": 26036.55,
    "source": "open.er-api.com",
-   "asof": "2026-12-16T09:39+07:00",
+   "asof": "2026-12-16T10:34+07:00",
    "stale": false,
    "change": 31.39,
    "change_pct": 0.121,
    "spark": [
     26085.88,
     26085.88,
-    26085.88,
     26075.18,
     26075.18,
     26075.18,
@@ -316,6 +315,7 @@
     26005.16,
     26005.16,
     26005.16,
+    26036.55,
     26036.55,
     26036.55
    ]
