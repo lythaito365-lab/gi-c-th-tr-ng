@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T07:48:23+07:00",
+ "updated": "2026-12-18T08:46:34+07:00",
  "demo": false,
  "errors": [
   "sjc: HTTPError: HTTP Error 403: Forbidden"
@@ -11,14 +11,13 @@
    "cat": "ngoai-te",
    "region": "all",
    "unit": "đ",
-   "price": 3953.16,
+   "price": 3954.81,
    "source": "Vietcombank",
-   "asof": "2026-12-18T07:48+07:00",
+   "asof": "2026-12-18T08:46+07:00",
    "stale": false,
-   "change": 4.02,
-   "change_pct": 0.102,
+   "change": 6.45,
+   "change_pct": 0.163,
    "spark": [
-    3949.16,
     3944.15,
     3947.18,
     3947.18,
@@ -65,7 +64,8 @@
     3953.16,
     3953.16,
     3953.16,
-    3953.16
+    3953.16,
+    3954.81
    ]
   },
   {
@@ -74,14 +74,13 @@
    "cat": "ngoai-te",
    "region": "all",
    "unit": "đ",
-   "price": 28652.46,
+   "price": 28716.72,
    "source": "Vietcombank",
-   "asof": "2026-12-18T07:48+07:00",
+   "asof": "2026-12-18T08:46+07:00",
    "stale": false,
-   "change": -79.41,
-   "change_pct": -0.276,
+   "change": 163.78,
+   "change_pct": 0.574,
    "spark": [
-    28702.43,
     28627.78,
     28649.79,
     28649.79,
@@ -128,7 +127,8 @@
     28652.46,
     28652.46,
     28652.46,
-    28652.46
+    28652.46,
+    28716.72
    ]
   },
   {
@@ -137,14 +137,13 @@
    "cat": "ngoai-te",
    "region": "all",
    "unit": "đ",
-   "price": 165.83,
+   "price": 166.3,
    "source": "Vietcombank",
-   "asof": "2026-12-18T07:48+07:00",
+   "asof": "2026-12-18T08:46+07:00",
    "stale": false,
-   "change": 0.27,
-   "change_pct": 0.163,
+   "change": 0.62,
+   "change_pct": 0.374,
    "spark": [
-    165.42,
     165.21,
     165.33,
     165.33,
@@ -191,7 +190,8 @@
     165.83,
     165.83,
     165.83,
-    165.83
+    165.83,
+    166.3
    ]
   },
   {
@@ -202,10 +202,10 @@
    "unit": "đ",
    "price": 26290.0,
    "source": "Vietcombank",
-   "asof": "2026-12-18T07:48+07:00",
+   "asof": "2026-12-18T08:46+07:00",
    "stale": false,
-   "change": 30.0,
-   "change_pct": 0.114,
+   "change": 20.0,
+   "change_pct": 0.076,
    "spark": [
     26180.0,
     26180.0,
@@ -265,7 +265,7 @@
    "unit": "đ",
    "price": 26071.97,
    "source": "open.er-api.com",
-   "asof": "2026-12-18T07:48+07:00",
+   "asof": "2026-12-18T08:46+07:00",
    "stale": false,
    "change": 37.79,
    "change_pct": 0.145,
